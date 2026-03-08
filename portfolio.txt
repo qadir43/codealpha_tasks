@@ -1,0 +1,5 @@
+Stock Portfolio Tracker
+=====================
+GOOGLE: Quantity=120, Price=120, Total=14400
+
+Total Investment: $14400
